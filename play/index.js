@@ -18,8 +18,8 @@ System.register(["./application.js"], function (_export, _context) {
       application = new Application();
       topLevelImport('cc').then(function (engine) {
         /* language-cache */
-        application.settingsPath = 'src/settings.json?v=6e9bb6a037e40927';
-        const versions = {"85074353-923f-483b-8e16-aa5ac3d54ee9":"0a089e4657b2b8ce","2e7fe6a8-d9a7-4b69-8e46-d3647bc34845":"688951ccd461d3a2","5d2146b8-bbf3-466e-8c2a-808657451df9":"6d417e71857a7aa4","2e8cab1a-6584-4ba4-9138-9e9f310c7a8c":"f29dccda387c46e1","98c3ea81-8a59-4910-bdb2-118875679707":"f391a26f724c9172","ee9701c0-8ce6-4097-a070-c197bc1c7d29":"e36fbbe3a4875f92","8a9c6ba7-a94a-4d50-858b-8efa42753e8a":"0af05a0a923330dc","46517a47-080d-4a72-8d81-7b4bc5019280":"734c7a9684fc9b8b"};
+        application.settingsPath = 'src/settings.json?v=eca0d6bc04f6e137';
+        const versions = {"85074353-923f-483b-8e16-aa5ac3d54ee9":"b6a6fb310b284fad","2e7fe6a8-d9a7-4b69-8e46-d3647bc34845":"fff1e818a51ae780","5d2146b8-bbf3-466e-8c2a-808657451df9":"0b35b38c62540dd7","2e8cab1a-6584-4ba4-9138-9e9f310c7a8c":"42aaed7f4657a63d","98c3ea81-8a59-4910-bdb2-118875679707":"f8f792b350c363dd","ee9701c0-8ce6-4097-a070-c197bc1c7d29":"f775f3a2ee120140","8a9c6ba7-a94a-4d50-858b-8efa42753e8a":"4576283e9ef48bfd","46517a47-080d-4a72-8d81-7b4bc5019280":"30bbf8827c1eb06a"};
         engine.assetManager.transformPipeline.append(function (task) {
           for (const item of task.input) {
             const v = versions[item.uuid];
