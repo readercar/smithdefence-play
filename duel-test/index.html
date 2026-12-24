@@ -4,7 +4,7 @@
 @font-face{font-family:ink;src:url('font.ttf')}
 *{box-sizing:border-box}body{margin:0;text-align:center;color:#ffe7ba;background:#171210;font:17px ink,sans-serif}
 body:before{content:"";position:fixed;inset:-15px;background:linear-gradient(#100b08a8,#100b08e0),var(--bg) center/cover;filter:blur(4px);z-index:-1}
-main{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:20px 4px}
+main{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:20px 0}
 h1{margin:0;color:#ffcc71;letter-spacing:.17em;font-size:34px;text-shadow:2px 3px #22120b}
 small{color:#ddc7a1;font-size:13px;line-height:1.6}
 button{font:inherit;color:#27180e;padding:13px 20px;border:2px solid #211712;border-radius:8px;background:linear-gradient(#ffe296,#eea13e);box-shadow:inset 0 0 0 2px #ffde95,0 4px #1b110c;cursor:pointer}
@@ -21,4 +21,4 @@ body.busy footer{visibility:hidden}body.busy #actions{visibility:hidden}
 <div id="actions"><button id="play" disabled>랜덤 대결 시작</button> <button id="again" disabled>다시 보기</button>
 <label><input type="checkbox" id="normal"> 출진 확률로 추첨 <span id="rate"></span></label></div>
 <footer><small>기본 모드는 매번 일기토가 열립니다.<br>테스트 결과는 계정에 저장되지 않습니다.</small></footer></main>
-<script src="duel.js?v=2"></script></html>
+<script src="duel.js?v=4"></script></html>
