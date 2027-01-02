@@ -18,7 +18,7 @@ System.register(["./application.js"], function (_export, _context) {
       application = new Application();
       topLevelImport('cc').then(function (engine) {
         /* language-cache */
-        application.settingsPath = 'src/settings.drill-8ac8ea7c6366ea13.json?v=1c4a4cfd330f7953';
+        application.settingsPath = 'src/settings.drill-3bc7d6ce77ebb4eb.json?v=1c364917f1a9ea72';
         const atlases = new Set(["13652897b","136ffb29a","139fba883","14c388750","151b5ca3a","155558d2a","160132a16","16602b190","16d8036af","174356f09","17b04cecf","180855f38","1828f2c40","184b635bf","1856b124e","1892914b1","191984dcc","1bf2a0a77","1bfe6d09f","1c91e28d6","1caa0b76d","1cac332a4","1cfea2de3","1d29101cf","1d6f4d42f"]);
         const drillLanguages=new Set(["2e7fe6a8-d9a7-4b69-8e46-d3647bc34845", "2e8cab1a-6584-4ba4-9138-9e9f310c7a8c", "46517a47-080d-4a72-8d81-7b4bc5019280", "5d2146b8-bbf3-466e-8c2a-808657451df9", "85074353-923f-483b-8e16-aa5ac3d54ee9", "8a9c6ba7-a94a-4d50-858b-8efa42753e8a", "98c3ea81-8a59-4910-bdb2-118875679707", "ee9701c0-8ce6-4097-a070-c197bc1c7d29"]);
         const versions = {"85074353-923f-483b-8e16-aa5ac3d54ee9":"b9bd092be137ec28","2e7fe6a8-d9a7-4b69-8e46-d3647bc34845":"a3c3cf2290559b3d","5d2146b8-bbf3-466e-8c2a-808657451df9":"79e1688e079eea02","2e8cab1a-6584-4ba4-9138-9e9f310c7a8c":"6d2c525a8d359924","98c3ea81-8a59-4910-bdb2-118875679707":"f9974bbc8f547fa3","ee9701c0-8ce6-4097-a070-c197bc1c7d29":"ec56a5ef03316fc0","8a9c6ba7-a94a-4d50-858b-8efa42753e8a":"b2acf51684fb7e55","46517a47-080d-4a72-8d81-7b4bc5019280":"3185c80fe36e5f05","63c3bd7f-59e0-44dd-ba37-d4d462901441":"4bc0a2cd9d5f7436","3c1b2210-c416-490d-bbd7-506eca541678":"4d57c1863d70c4d3","aa9f99ab-6a38-4ac5-993c-c8dfc73c7ff7":"60928632edcd22b5","0f2938c1-b96c-4d22-9fb9-6e3e790a14b3":"60928632edcd22b5","9c7471cf-1a93-4af3-8574-5d944d1e876a":"60928632edcd22b5","93e5c097-73f4-4e95-aad0-8ef5db1580a7":"13d5bd231b28cf1b"};
@@ -28,9 +28,9 @@ System.register(["./application.js"], function (_export, _context) {
             if (item.isNative && item.url.endsWith('.png') && atlases.has(item.url.slice(-13, -4))) {
               item.url = item.url.slice(0, -4) + '.webp';
             }
-            const v = versions[item.uuid] || versions[item.url.split('/').pop().split('.')[0]] || (item.url.includes('assets/resources/config.json') ? '8ac8ea7c6366ea13' : undefined);
+            const v = versions[item.uuid] || versions[item.url.split('/').pop().split('.')[0]] || (item.url.includes('assets/resources/config.json') ? '3bc7d6ce77ebb4eb' : undefined);
             if (!item.isNative && drillLanguages.has(item.url.split('/').pop().split('.')[0]) && item.url.endsWith('.json')) {
-              item.url = item.url.slice(0,-5) + '.drill-8ac8ea7c6366ea13.json';
+              item.url = item.url.slice(0,-5) + '.drill-3bc7d6ce77ebb4eb.json';
             }
             const tag = nativeVersions[item.uuid] || nativeVersions[item.url.split('/').pop().split('.')[0]] || (!item.isNative && v);
             if (tag && !item.url.includes('?')) item.url += '?v=' + tag;
